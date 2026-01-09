@@ -84,7 +84,9 @@ pip install -r requirements.txt
 
 #### Шаблон `.env`
 BOT_TOKEN=ВАШ_TELEGRAM_BOT_TOKEN
+
 MISTRAL_API_KEY=ВАШ_MISTRAL_API_KEY
+
 MISTRAL_MODEL=mistral-small-latest
 
 WHISPER_MODEL=small
